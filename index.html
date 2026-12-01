@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./BS/css/bootstrap.min.css">
+    <title>GlamBeauty - Tienda En Línea</title>
+</head>
+<body class="d-flex align-items-center justify-content-center vh-100" style="background-color: #fff0f5;">
+    <div class="card shadow p-4" style="width: 22rem;">
+        <h3 class="text-center mb-3" style="color: #d81b60;">Inicio de Sesión</h3>
+        <form id="loginForm">
+            <div class="mb-3">
+                <label for="usuario" class="form-label">Usuario</label>
+                <input type="text" id="usuario" class="form-control" placeholder="Introduce tu nombre de usuario" required>
+            </div>
+            <div class="mb-3">
+                <label for="clave" class="form-label">Contraseña</label>
+                <input type="password" id="clave" class="form-control" placeholder="Introduce tu contraseña" required>
+            </div>
+            <button type="submit" class="btn w-100 text-white" style="background-color: #f48fb1;">Ingresar</button>
+        </form>
+        <p id="mensaje" class="text-center mt-3 text-danger"></p>
+    </div>
+
+    <script src="./JS/login.js"></script>
+</body>
+</html>
